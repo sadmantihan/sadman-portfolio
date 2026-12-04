@@ -2,6 +2,10 @@ import { ChevronDown } from "lucide-react";
 import styles from "./experience.module.css";
 
 const certificates = [
+    {
+    title: "Aspire Leaders Program (ALP) 2026",
+    href: "/certificates/aspire-leaders-program.pdf",
+  },
   {
     title: "Assistant Website Management Secretary (Appreciation)",
     href: "/certificates/cuss-website-secretary-cert.pdf",

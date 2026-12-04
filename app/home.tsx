@@ -36,7 +36,7 @@ const contact = {
   whatsapp: "https://wa.me/8801704776493",
   github: "https://github.com/sadmantihan",
   linkedin: "https://www.linkedin.com/in/md-sadman-sami-khan",
-  location: "Chandpur, Chattogram, Bangladesh",
+  location: "Dhaka, Bangladesh",
 };
 
 const navigation = [
@@ -59,8 +59,6 @@ type Project = {
   desc: string;
   tags: string[];
   url: string;
-  supervisor?: string;
-  supervisorUrl?: string;
   thesisPdf?: string;
   detail?: string;
 };
@@ -85,9 +83,6 @@ const projects: Project[] = [
     desc: "Making multi-hop knowledge graph reasoning more efficient with adaptive, uncertainty-aware search-space pruning. Evaluated on WebQSP and CWQ within the RoG reasoning pipeline.",
     tags: ["Python", "PyTorch", "Knowledge graphs"],
     url: "https://github.com/sadmantihan/AdaPruner-KGQA",
-    supervisor: "Prof. Dr. Rudra Pratap Deb Nath",
-    supervisorUrl:
-      "https://scholar.google.com/citations?user=TkQGAWoAAAAJ&hl=en",
     thesisPdf: "/thesis/AdaPrunerKGQA-thesis.pdf",
     detail:
       "2.24% / 5.05% fewer graph edges examined on WebQSP / CWQ; 99.20% / 98.72% of RoG-reachable answers retained.",
@@ -448,19 +443,6 @@ export default function Home() {
                         </h3>
                       </div>
 
-                      {project.supervisor && project.supervisorUrl && (
-                        <p className="project-supervisor">
-                          Supervisor:{" "}
-                          <a
-                            href={project.supervisorUrl}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="profile-link name-link"
-                          >
-                            {project.supervisor}
-                          </a>
-                        </p>
-                      )}
 
                       <p>{project.desc}</p>
 
@@ -542,7 +524,19 @@ export default function Home() {
                 </div>
 
                 <p>University of Chittagong</p>
-                <span className="pill">CGPA 3.61 / 4.00</span>
+                <span className="pill">CGPA 3.66 / 4.00</span>
+                <p>Ranked 9th out of 79 students.</p>
+                <p>
+                  Thesis supervisor:{" "}
+                  <a
+                    href="https://scholar.google.com/citations?user=TkQGAWoAAAAJ&hl=en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="profile-link name-link"
+                  >
+                    Prof. Dr. Rudra Pratap Deb Nath
+                  </a>
+                </p>
                 <div className="education-coursework">
                   <h4 id="coursework-heading">Relevant Coursework</h4>
 
@@ -558,6 +552,7 @@ export default function Home() {
                       "Design and Analysis of Algorithms",
                       "Software Engineering and Design Pattern",
                       "Data Integration and Analytics",
+                      "Machine Learning",
                       "Artificial Intelligence",
                       "Data Engineering",
                     ].map((course) => (

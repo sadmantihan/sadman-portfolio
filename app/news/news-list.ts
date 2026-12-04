@@ -17,9 +17,16 @@ export const news: NewsItem[] = [
   {
     id: "aspire-leaders-cohort-4-2026",
     date: "2026-10-19",
-    text: "Accepted into Cohort 4 of the 2026 Aspire Leaders Program, a global leadership development program offered by Aspire Institute.",
+    text: "Accepted into Cohort 4 of the 2026 Aspire Leaders Program, a remote global leadership development program offered by Aspire Institute.",
     href: "https://www.aspireleaders.org/",
     linkLabel: "About Aspire",
+  },
+  {
+    id: "aspire-leaders-cohort-4-2026-completion",
+    date: "2026-12-04",
+    text: "successfully completed all modules of the 2026 Aspire Leaders Program (ALP) and received a certificate of completion.",
+    href: "",
+    linkLabel: "",
   },
   {
     id: "flyrank-ai-ml-internship",
