@@ -518,7 +518,7 @@ export default function Home() {
             <div className="education">
               <div>
                 <div className="education-degree-header">
-                  <h3>B.Sc. in Computer Science and Engineering</h3>
+                  <h3>B.Sc. Engg. in Computer Science and Engineering</h3>
 
                   <span className="education-year">2026</span>
                 </div>
