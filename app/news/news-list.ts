@@ -24,7 +24,7 @@ export const news: NewsItem[] = [
   {
     id: "aspire-leaders-cohort-4-2026-completion",
     date: "2026-12-04",
-    text: "successfully completed all modules of the 2026 Aspire Leaders Program (ALP) and received a certificate of completion.",
+    text: "Successfully completed all modules of the 2026 Aspire Leaders Program (ALP) and received a certificate of completion.",
     href: "",
     linkLabel: "",
   },
